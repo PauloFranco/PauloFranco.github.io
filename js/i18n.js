@@ -41,7 +41,7 @@ window.PORTFOLIO_I18N = {
     'skills.groupFrontend': 'Frontend & Practices',
     'skills.sqlOpt': 'SQL Optimization',
     'skills.techLead': 'Tech Leadership',
-    'skills.aiDev': 'AI Dev (Claude)',
+    'skills.aiDev': 'Agentic AI',
 
     'clients.eyebrow': 'Commercial & Client Work',
     'clients.title': 'Systems & Platforms Delivered',
@@ -67,7 +67,7 @@ window.PORTFOLIO_I18N = {
     'exp.role1.company': 'DataArt · Full-time · United States (Remote)',
     'exp.role1.b1': 'Spearheaded refactoring and migration of a legacy production platform from Zend Framework 1 to Laravel 13 with modern PHP standards and security hardening.',
     'exp.role1.b2': 'Reduced report generation times by nearly 100x through database optimization, query rewrites, and caching strategies.',
-    'exp.role1.b3': 'Manage cloud infrastructure and delivery workflows using AWS, Terraform, Git, and AI-assisted engineering with Claude.',
+    'exp.role1.b3': 'Manage cloud infrastructure and modern delivery pipelines using AWS, Terraform, Git, and agentic AI development workflows.',
 
     'exp.role2.title': 'Back-end Software Engineer',
     'exp.role2.date': 'Jun 2021 – May 2022',
@@ -135,7 +135,7 @@ window.PORTFOLIO_I18N = {
 
     'connect.eyebrow': 'Get in Touch',
     'connect.title': 'Connect',
-    'connect.subtitle': 'Available for remote engineering roles and consulting.',
+    'connect.subtitle': 'Always glad to connect on software engineering, architecture, and technical leadership.',
     'connect.emailLabel': 'Email',
     'connect.githubLabel': 'GitHub',
     'connect.linkedinLabel': 'LinkedIn',
@@ -189,7 +189,7 @@ window.PORTFOLIO_I18N = {
     'skills.groupFrontend': 'Frontend & Práticas',
     'skills.sqlOpt': 'Otimização SQL',
     'skills.techLead': 'Liderança Técnica',
-    'skills.aiDev': 'Dev com IA (Claude)',
+    'skills.aiDev': 'Agentes de IA',
 
     'clients.eyebrow': 'Clientes & Projetos Comerciais',
     'clients.title': 'Sistemas e Plataformas Entregues',
@@ -215,7 +215,7 @@ window.PORTFOLIO_I18N = {
     'exp.role1.company': 'DataArt · Tempo integral · Estados Unidos (Remoto)',
     'exp.role1.b1': 'Liderei a refatoração e migração de uma plataforma em produção de Zend Framework 1 para Laravel 13 com padrões modernos de PHP e hardening de segurança.',
     'exp.role1.b2': 'Reduzi em quase 100x o tempo de geração de relatórios com otimização de banco de dados, reescrita de queries e estratégias de cache.',
-    'exp.role1.b3': 'Gerencio infraestrutura em nuvem e fluxos de entrega com AWS, Terraform, Git e engenharia assistida por IA com Claude.',
+    'exp.role1.b3': 'Gerencio infraestrutura em nuvem e pipelines de entrega com AWS, Terraform, Git e fluxos de desenvolvimento com agentes de IA.',
 
     'exp.role2.title': 'Engenheiro de Software Back-end',
     'exp.role2.date': 'Jun 2021 – Mai 2022',
@@ -283,7 +283,7 @@ window.PORTFOLIO_I18N = {
 
     'connect.eyebrow': 'Vamos Conversar',
     'connect.title': 'Contato',
-    'connect.subtitle': 'Disponível para posições remotas e consultoria em engenharia.',
+    'connect.subtitle': 'Sempre aberto a trocar ideias sobre engenharia de software, arquitetura e liderança técnica.',
     'connect.emailLabel': 'E-mail',
     'connect.githubLabel': 'GitHub',
     'connect.linkedinLabel': 'LinkedIn',
