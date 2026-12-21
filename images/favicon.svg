@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PF">
   <defs>
-    <linearGradient id="pf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#182030"/>
+      <stop offset="100%" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="pf-accent" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
-    <linearGradient id="pf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141821"/>
-      <stop offset="100%" stop-color="#0b0d12"/>
-    </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#pf-bg)" stroke="url(#pf-grad)" stroke-width="2.5"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="-1" fill="url(#pf-grad)">PF</text>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#pf-bg)" stroke="url(#pf-accent)" stroke-width="4"/>
+  <!-- Bold geometric P -->
+  <path fill="url(#pf-accent)" fill-rule="evenodd" d="M12 16h12.5c5.8 0 9.5 3.6 9.5 9.2 0 5.6-3.7 9.3-9.5 9.3H18.5V48H12V16zm6.5 6v6.5h5.2c2.4 0 3.9-1.2 3.9-3.25S26.1 22 23.7 22h-5.2z"/>
+  <!-- Bold geometric F -->
+  <path fill="url(#pf-accent)" d="M38 16h15v6h-8.5v7H52v6h-7.5v13H38V16z"/>
 </svg>
