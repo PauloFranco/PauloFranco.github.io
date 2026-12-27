@@ -238,5 +238,30 @@
         }
       });
     }
+
+    // 6. Apostilando screenshot lightboxes (Web + Mobile)
+    function setupLightbox(btnId, lightboxId, closeBtnClass) {
+      var btn = document.getElementById(btnId);
+      var dialog = document.getElementById(lightboxId);
+      var close = dialog ? dialog.querySelector('.' + closeBtnClass) : null;
+      if (btn && dialog && typeof dialog.showModal === 'function') {
+        btn.addEventListener('click', function () {
+          dialog.showModal();
+        });
+        if (close) {
+          close.addEventListener('click', function () {
+            dialog.close();
+          });
+        }
+        dialog.addEventListener('click', function (event) {
+          if (event.target === dialog) {
+            dialog.close();
+          }
+        });
+      }
+    }
+
+    setupLightbox('apostilando-web-btn', 'apostilando-web-lightbox', 'apostilando-web-lightbox-close');
+    setupLightbox('apostilando-mobile-btn', 'apostilando-mobile-lightbox', 'apostilando-mobile-lightbox-close');
   });
 })();

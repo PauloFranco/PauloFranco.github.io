@@ -166,11 +166,55 @@
           <span class="version-badge version-badge-active" data-i18n="featured.status">Active</span>
         </div>
 
-        <div class="featured-hero-icon" aria-hidden="true">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
-            <path d="m9 9.5 2 2 4-4"></path>
-          </svg>
+        <div class="preview-composition">
+          <button
+            type="button"
+            id="apostilando-web-btn"
+            class="preview-desktop-trigger"
+            aria-label="Enlarge Apostilando desktop screenshot"
+            data-i18n-aria="featured.enlargeWebAria"
+          >
+            <img
+              src="images/apostilando-web-preview.png"
+              alt="Apostilando web interface showing exam analytics and topic probability rankings"
+              data-i18n-alt="featured.webAlt"
+              width="1440"
+              height="900"
+            >
+            <span class="preview-cue">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+                <path d="M11 8v6M8 11h6"></path>
+              </svg>
+              <span data-i18n="featured.enlargeWeb">Web</span>
+            </span>
+          </button>
+          <button
+            type="button"
+            id="apostilando-mobile-btn"
+            class="preview-mobile-trigger"
+            aria-label="Enlarge Apostilando mobile screenshot"
+            data-i18n-aria="featured.enlargeMobileAria"
+          >
+            <div class="phone-frame">
+              <img
+                src="images/apostilando-mobile-preview.png"
+                alt="Apostilando mobile interface with native bottom navigation"
+                data-i18n-alt="featured.mobileAlt"
+                width="390"
+                height="844"
+              >
+            </div>
+            <span class="preview-cue preview-cue-mobile">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+                <path d="M11 8v6M8 11h6"></path>
+              </svg>
+              <span data-i18n="featured.enlargeMobile">Mobile</span>
+            </span>
+          </button>
         </div>
 
         <p class="project-desc" data-i18n="featured.desc">Strategic preparation platform for Brazilian public civil-service exams (concursos públicos), with an active Banco do Nordeste (BNB) proof-of-concept covering Analista Bancário and Analista de Sistemas — including exam/topic catalog analytics, curated question banks, practice attempts, and a mobile-first editorial UI.</p>
@@ -699,6 +743,62 @@
         alt="WowRust Midnight Edition full interface screenshot"
         width="1306"
         height="853"
+      >
+    </div>
+  </dialog>
+
+  <!-- Apostilando Web Screenshot Lightbox -->
+  <dialog id="apostilando-web-lightbox" class="lightbox" aria-labelledby="apostilando-web-lightbox-heading">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <h3 id="apostilando-web-lightbox-heading" class="lightbox-title" data-i18n="featured.webLightboxTitle">Apostilando — Desktop Web Interface</h3>
+        <button
+          type="button"
+          class="lightbox-close apostilando-web-lightbox-close"
+          aria-label="Close screenshot preview"
+          data-i18n-aria="featured.lightboxCloseAria"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <img
+        class="lightbox-img"
+        src="images/apostilando-web-preview.png"
+        alt="Apostilando web interface showing exam analytics and topic probability rankings"
+        data-i18n-alt="featured.webAlt"
+        width="1440"
+        height="900"
+      >
+    </div>
+  </dialog>
+
+  <!-- Apostilando Mobile Screenshot Lightbox -->
+  <dialog id="apostilando-mobile-lightbox" class="lightbox lightbox-mobile" aria-labelledby="apostilando-mobile-lightbox-heading">
+    <div class="lightbox-inner lightbox-inner-mobile">
+      <div class="lightbox-bar">
+        <h3 id="apostilando-mobile-lightbox-heading" class="lightbox-title" data-i18n="featured.mobileLightboxTitle">Apostilando — Mobile Interface</h3>
+        <button
+          type="button"
+          class="lightbox-close apostilando-mobile-lightbox-close"
+          aria-label="Close screenshot preview"
+          data-i18n-aria="featured.lightboxCloseAria"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <img
+        class="lightbox-img lightbox-img-mobile"
+        src="images/apostilando-mobile-preview.png"
+        alt="Apostilando mobile interface with native bottom navigation"
+        data-i18n-alt="featured.mobileAlt"
+        width="390"
+        height="844"
       >
     </div>
   </dialog>
