@@ -713,13 +713,14 @@ button {
   color: var(--accent);
 }
 
-/* Preview Composition (Web + Mobile side by side) */
+/* Preview Composition (Web + Mobile side by side) — Compact */
 .preview-composition {
   position: relative;
   display: flex;
   align-items: flex-end;
   gap: 0;
-  min-height: 180px;
+  height: 170px;
+  max-height: 170px;
 }
 
 .preview-desktop-trigger {
@@ -727,6 +728,7 @@ button {
   display: block;
   flex: 1;
   min-width: 0;
+  height: 100%;
   padding: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -737,8 +739,7 @@ button {
 
 .preview-desktop-trigger img {
   width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 10;
+  height: 100%;
   object-fit: cover;
   object-position: top left;
   transition: transform 0.35s ease;
@@ -750,8 +751,8 @@ button {
 
 .preview-mobile-trigger {
   position: absolute;
-  right: 12px;
-  bottom: 10px;
+  right: 10px;
+  bottom: 8px;
   padding: 0;
   border: none;
   background: transparent;
@@ -761,17 +762,17 @@ button {
 }
 
 .preview-mobile-trigger:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
 .phone-frame {
   position: relative;
-  width: 68px;
-  padding: 4px;
-  border-radius: 12px;
+  width: 44px;
+  padding: 3px;
+  border-radius: 8px;
   background: linear-gradient(145deg, #1a1f2e, #0d1117);
   box-shadow:
-    0 8px 24px -8px rgba(0, 0, 0, 0.6),
+    0 4px 12px -4px rgba(0, 0, 0, 0.5),
     0 0 0 1px rgba(255, 255, 255, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
@@ -779,7 +780,7 @@ button {
 [data-theme="light"] .phone-frame {
   background: linear-gradient(145deg, #e8ecf4, #d1d9e6);
   box-shadow:
-    0 8px 24px -8px rgba(0, 0, 0, 0.18),
+    0 4px 12px -4px rgba(0, 0, 0, 0.15),
     0 0 0 1px rgba(0, 0, 0, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
@@ -787,12 +788,12 @@ button {
 .phone-frame::before {
   content: '';
   position: absolute;
-  top: 6px;
+  top: 4px;
   left: 50%;
   transform: translateX(-50%);
-  width: 24px;
-  height: 4px;
-  border-radius: 3px;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
   background: rgba(255, 255, 255, 0.12);
   z-index: 3;
 }
@@ -804,9 +805,8 @@ button {
 .phone-frame img {
   display: block;
   width: 100%;
-  height: auto;
-  border-radius: 8px;
-  aspect-ratio: 390 / 844;
+  height: 82px;
+  border-radius: 5px;
   object-fit: cover;
   object-position: top;
 }
@@ -814,44 +814,46 @@ button {
 .preview-cue-mobile {
   position: absolute;
   left: 50%;
-  bottom: -8px;
+  bottom: -6px;
   transform: translateX(-50%);
   right: auto;
-  padding: 3px 7px;
-  font-size: 10px;
+  padding: 2px 6px;
+  font-size: 9px;
 }
 
 /* Responsive preview composition */
 @media (max-width: 680px) {
   .preview-composition {
-    min-height: 140px;
+    height: 140px;
+    max-height: 140px;
   }
 
   .phone-frame {
-    width: 56px;
-    padding: 3px;
-    border-radius: 10px;
+    width: 38px;
+    padding: 2px;
+    border-radius: 6px;
   }
 
   .phone-frame::before {
-    width: 18px;
-    height: 3px;
-    top: 5px;
+    width: 12px;
+    height: 2px;
+    top: 3px;
   }
 
   .phone-frame img {
-    border-radius: 7px;
+    height: 68px;
+    border-radius: 4px;
   }
 
   .preview-mobile-trigger {
-    right: 8px;
-    bottom: 8px;
+    right: 6px;
+    bottom: 6px;
   }
 
   .preview-cue-mobile {
     padding: 2px 5px;
-    font-size: 9px;
-    bottom: -6px;
+    font-size: 8px;
+    bottom: -5px;
   }
 }
 
