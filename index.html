@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paulo Franco — Software Engineer &amp; Tech Lead</title>
+  <title>Paulo Franco | Software Engineer &amp; Tech Lead</title>
   <meta name="description" content="Bilingual portfolio of Paulo Franco, Software Engineer &amp; Tech Lead with 10+ years of experience in PHP, Laravel, SQL optimization, AWS, Terraform, and Rust.">
   <meta name="author" content="Paulo Franco">
   <link rel="canonical" href="https://paulofranco.github.io/">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Paulo Franco — Software Engineer &amp; Tech Lead">
+  <meta property="og:title" content="Paulo Franco | Software Engineer &amp; Tech Lead">
   <meta property="og:description" content="10+ years building, modernizing, and scaling PHP/Laravel web systems, enterprise platforms, AWS/Terraform cloud workflows, and native Rust tooling.">
   <meta property="og:url" content="https://paulofranco.github.io/">
   <meta property="og:image" content="https://paulofranco.github.io/images/og-preview.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Paulo Franco — Software Engineer &amp; Tech Lead">
+  <meta name="twitter:title" content="Paulo Franco | Software Engineer &amp; Tech Lead">
   <meta name="twitter:description" content="Software Engineer &amp; Tech Lead | PHP, Laravel, SQL Optimization, AWS, Terraform &amp; Rust.">
   <meta name="twitter:image" content="https://paulofranco.github.io/images/og-preview.jpg">
 
@@ -39,9 +39,21 @@
         }
         document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
         var q = new URLSearchParams(window.location.search).get('lang');
-        var l = (q && q.toLowerCase().indexOf('pt') === 0) ? 'pt'
-          : (q && q.toLowerCase() === 'en') ? 'en'
-          : (localStorage.getItem('pf-lang') === 'pt' ? 'pt' : 'en');
+        var stored = localStorage.getItem('pf-lang');
+        var l;
+        if (q && q.toLowerCase().indexOf('pt') === 0) {
+          l = 'pt';
+        } else if (q && q.toLowerCase() === 'en') {
+          l = 'en';
+        } else if (stored === 'pt' || stored === 'en') {
+          l = stored;
+        } else {
+          var langs = (navigator.languages && navigator.languages.length)
+            ? navigator.languages
+            : [navigator.language || navigator.userLanguage || ''];
+          var primary = String(langs[0] || '').toLowerCase();
+          l = primary.indexOf('pt') === 0 ? 'pt' : 'en';
+        }
         document.documentElement.setAttribute('data-lang', l);
         document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en';
       } catch (e) {}
@@ -120,7 +132,7 @@
           </div>
 
           <div class="hero-bio" style="margin-top: 18px;">
-            <p data-i18n="hero.bio1">Software Engineer and Tech Lead with over a decade of experience building, modernizing, and scaling web applications — primarily with PHP and Laravel — for banks, financial services, and enterprise clients.</p>
+            <p data-i18n="hero.bio1">Software Engineer and Tech Lead with over a decade of experience building, modernizing, and scaling web applications, primarily with PHP and Laravel, for banks, financial services, and enterprise clients.</p>
             <p data-i18n="hero.bio2">Working closely with multicultural remote teams to guide technical decisions, modernize legacy platforms, harden security, and eliminate critical database bottlenecks. Outside of web backends, I build native desktop tooling in Rust.</p>
           </div>
         </div>
@@ -209,7 +221,7 @@
           </button>
         </div>
 
-        <p class="project-desc" data-i18n="featured.desc">Strategic preparation platform for Brazilian public civil-service exams (concursos públicos), with an active Banco do Nordeste (BNB) proof-of-concept covering Analista Bancário and Analista de Sistemas — including exam/topic catalog analytics, curated question banks, practice attempts, and a mobile-first editorial UI.</p>
+        <p class="project-desc" data-i18n="featured.desc">Strategic preparation platform for Brazilian civil-service exams (concursos) covering BNB and Banco Central (BCB). Features 1,319 official questions across 12 verified exam packs, ingested via a custom Blood CLI crawler that scrapes and parses official PDFs and answer keys from Cebraspe, Cesgranrio, FGV, and FCC.</p>
 
         <div class="tag-row">
           <span class="tag tag-php">PHP 8.3</span>
@@ -351,7 +363,10 @@
         <div class="clients-grid">
           <a class="client-card" href="https://www.dataart.com/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-dataart" aria-hidden="true">DA</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/dataart.png" alt="DataArt logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-dataart" hidden>DA</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">DataArt</h3>
                 <span class="client-meta" data-i18n="clients.dataart.meta">2022 – Present · Tech Lead</span>
@@ -371,7 +386,10 @@
 
           <a class="client-card" href="https://yetz.com.br/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-yetz" aria-hidden="true">YZ</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/yetz.png" alt="Yetz IncentiveTech logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-yetz" hidden>YZ</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">Yetz IncentiveTech</h3>
                 <span class="client-meta" data-i18n="clients.yetz.meta">2021 – 2022 · Rewards Platform</span>
@@ -391,7 +409,10 @@
 
           <a class="client-card" href="https://sppost.com.br/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-sppost" aria-hidden="true">SP</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/sppost.png" alt="SP Postservice logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-sppost" hidden>SP</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">SP Postservice</h3>
                 <span class="client-meta" data-i18n="clients.sppost.meta">2019 – 2021 · Omnichannel Campaigns</span>
@@ -411,7 +432,10 @@
 
           <a class="client-card" href="https://lemitti.com/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-lemit" aria-hidden="true">LM</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/lemit.png" alt="Lemit logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-lemit" hidden>LM</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">Lemit</h3>
                 <span class="client-meta" data-i18n="clients.lemit.meta">2018 – 2019 · Big Data &amp; Analytics</span>
@@ -431,7 +455,10 @@
 
           <a class="client-card" href="https://bookinfometadados.com.br/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-bookinfo" aria-hidden="true">BK</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/bookinfo.png" alt="Bookinfo / Mercado Editorial logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-bookinfo" hidden>BK</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">Bookinfo / Mercado Editorial</h3>
                 <span class="client-meta" data-i18n="clients.bookinfo.meta">2017 · Editora Blucher</span>
@@ -451,7 +478,10 @@
 
           <a class="client-card" href="https://servicos.ce.gov.br/" target="_blank" rel="noopener noreferrer">
             <div class="client-head">
-              <span class="client-monogram mono-ceara" aria-hidden="true">CE</span>
+              <span class="client-logo" aria-hidden="true">
+                <img src="images/logos/ceara.png" alt="Acesso Cidadão / Ceará Digital logo" width="38" height="38" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.hidden=false;">
+                <span class="client-logo-fallback mono-ceara" hidden>CE</span>
+              </span>
               <div class="client-title-wrap">
                 <h3 class="client-name">Acesso Cidadão / Ceará Digital</h3>
                 <span class="client-meta" data-i18n="clients.ceara.meta">2014 – 2015 · Gov. do Estado do Ceará</span>
@@ -714,7 +744,7 @@
   <dialog id="wowrust-lightbox" class="lightbox" aria-labelledby="lightbox-heading">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <h3 id="lightbox-heading" class="lightbox-title" data-i18n="opensource.lightboxTitle">WowRust v0.9.0 — Midnight Edition UI Preview</h3>
+        <h3 id="lightbox-heading" class="lightbox-title" data-i18n="opensource.lightboxTitle">WowRust v0.9.0: Midnight Edition UI Preview</h3>
         <button
           type="button"
           id="lightbox-close"
@@ -742,7 +772,7 @@
   <dialog id="apostilando-web-lightbox" class="lightbox" aria-labelledby="apostilando-web-lightbox-heading">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <h3 id="apostilando-web-lightbox-heading" class="lightbox-title" data-i18n="featured.webLightboxTitle">Apostilando — Desktop Web Interface</h3>
+        <h3 id="apostilando-web-lightbox-heading" class="lightbox-title" data-i18n="featured.webLightboxTitle">Apostilando: Desktop Web Interface</h3>
         <button
           type="button"
           class="lightbox-close apostilando-web-lightbox-close"
@@ -770,7 +800,7 @@
   <dialog id="apostilando-mobile-lightbox" class="lightbox lightbox-mobile" aria-labelledby="apostilando-mobile-lightbox-heading">
     <div class="lightbox-inner lightbox-inner-mobile">
       <div class="lightbox-bar">
-        <h3 id="apostilando-mobile-lightbox-heading" class="lightbox-title" data-i18n="featured.mobileLightboxTitle">Apostilando — Mobile Interface</h3>
+        <h3 id="apostilando-mobile-lightbox-heading" class="lightbox-title" data-i18n="featured.mobileLightboxTitle">Apostilando: Mobile Interface</h3>
         <button
           type="button"
           class="lightbox-close apostilando-mobile-lightbox-close"

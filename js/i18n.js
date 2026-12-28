@@ -1,7 +1,7 @@
-/* Bilingual Dictionary — English (en) & Brazilian Portuguese (pt) */
+/* Bilingual Dictionary: English (en) & Brazilian Portuguese (pt) */
 window.PORTFOLIO_I18N = {
   en: {
-    'meta.title': 'Paulo Franco — Software Engineer & Tech Lead',
+    'meta.title': 'Paulo Franco | Software Engineer & Tech Lead',
     'meta.description': 'Bilingual portfolio of Paulo Franco, Software Engineer & Tech Lead with 10+ years of experience in PHP, Laravel, SQL optimization, AWS, Terraform, and Rust.',
     'skip.content': 'Skip to main content',
     'nav.projects': 'Projects',
@@ -16,7 +16,7 @@ window.PORTFOLIO_I18N = {
 
     'hero.role': 'Software Engineer & Tech Lead @ DataArt',
     'hero.status': 'Brazil · Remote Worldwide · EN / PT-BR',
-    'hero.bio1': 'Software Engineer and Tech Lead with over a decade of experience building, modernizing, and scaling web applications — primarily with PHP and Laravel — for banks, financial services, and enterprise clients.',
+    'hero.bio1': 'Software Engineer and Tech Lead with over a decade of experience building, modernizing, and scaling web applications, primarily with PHP and Laravel, for banks, financial services, and enterprise clients.',
     'hero.bio2': 'Working closely with multicultural remote teams to guide technical decisions, modernize legacy platforms, harden security, and eliminate critical database bottlenecks. Outside of web backends, I build native desktop tooling in Rust.',
     'hero.statExpVal': '10+ yrs',
     'hero.statExp': 'Experience',
@@ -35,15 +35,15 @@ window.PORTFOLIO_I18N = {
     'featured.enlargeMobileAria': 'Enlarge Apostilando mobile screenshot',
     'featured.webAlt': 'Apostilando web interface showing exam analytics and topic probability rankings',
     'featured.mobileAlt': 'Apostilando mobile interface with native bottom navigation',
-    'featured.webLightboxTitle': 'Apostilando — Desktop Web Interface',
-    'featured.mobileLightboxTitle': 'Apostilando — Mobile Interface',
+    'featured.webLightboxTitle': 'Apostilando: Desktop Web Interface',
+    'featured.mobileLightboxTitle': 'Apostilando: Mobile Interface',
     'featured.lightboxCloseAria': 'Close screenshot preview',
 
     'opensource.eyebrow': 'Open Source',
     'opensource.desc': 'A lightweight, native Windows World of Warcraft addon manager built in pure Rust with a GPU-accelerated Iced 0.14 UI. Sub-second startup, 60fps scrolling, multi-provider fingerprint matching (CurseForge, Wago, WoWInterface, GitHub), and built-in auto-updater.',
     'opensource.enlarge': 'Click to enlarge',
     'opensource.enlargeAria': 'Enlarge WowRust screenshot preview',
-    'opensource.lightboxTitle': 'WowRust v0.9.0 — Midnight Edition UI Preview',
+    'opensource.lightboxTitle': 'WowRust v0.9.0: Midnight Edition UI Preview',
     'opensource.lightboxCloseAria': 'Close screenshot preview',
     'opensource.repoBtn': 'View on GitHub',
     'opensource.releaseBtn': 'Latest Release',
@@ -163,7 +163,7 @@ window.PORTFOLIO_I18N = {
   },
 
   pt: {
-    'meta.title': 'Paulo Franco — Engenheiro de Software & Tech Lead',
+    'meta.title': 'Paulo Franco | Engenheiro de Software & Tech Lead',
     'meta.description': 'Portfólio bilíngue de Paulo Franco, Engenheiro de Software e Tech Lead com mais de 10 anos de experiência em PHP, Laravel, otimização SQL, AWS, Terraform e Rust.',
     'skip.content': 'Ir para o conteúdo principal',
     'nav.projects': 'Projetos',
@@ -178,7 +178,7 @@ window.PORTFOLIO_I18N = {
 
     'hero.role': 'Engenheiro de Software & Tech Lead @ DataArt',
     'hero.status': 'Brasil · Remoto Global · PT-BR / EN',
-    'hero.bio1': 'Engenheiro de Software e Tech Lead com mais de uma década de experiência construindo, modernizando e escalando aplicações web — principalmente com PHP e Laravel — para bancos, serviços financeiros e clientes corporativos.',
+    'hero.bio1': 'Engenheiro de Software e Tech Lead com mais de uma década de experiência construindo, modernizando e escalando aplicações web, principalmente com PHP e Laravel, para bancos, serviços financeiros e clientes corporativos.',
     'hero.bio2': 'Atuo próximo a equipes remotas multiculturais orientando decisões técnicas, modernizando sistemas legados, fortalecendo a segurança e resolvendo gargalos críticos de performance em banco de dados. Nas horas vagas, desenvolvo ferramentas desktop nativas em Rust.',
     'hero.statExpVal': '10+ anos',
     'hero.statExp': 'Experiência',
@@ -197,15 +197,15 @@ window.PORTFOLIO_I18N = {
     'featured.enlargeMobileAria': 'Ampliar captura de tela mobile do Apostilando',
     'featured.webAlt': 'Interface web do Apostilando exibindo análise de editais e ranking de probabilidade de tópicos',
     'featured.mobileAlt': 'Interface mobile do Apostilando com navegação nativa na barra inferior',
-    'featured.webLightboxTitle': 'Apostilando — Interface Web Desktop',
-    'featured.mobileLightboxTitle': 'Apostilando — Interface Mobile',
+    'featured.webLightboxTitle': 'Apostilando: Interface Web Desktop',
+    'featured.mobileLightboxTitle': 'Apostilando: Interface Mobile',
     'featured.lightboxCloseAria': 'Fechar prévia da imagem',
 
     'opensource.eyebrow': 'Código Aberto',
     'opensource.desc': 'Um gerenciador nativo e leve de addons para World of Warcraft no Windows, feito em Rust puro com interface Iced 0.14 acelerada por GPU. Inicialização abaixo de 1 segundo, rolagem a 60fps, correspondência multi-provedor (CurseForge, Wago, WoWInterface, GitHub) e auto-updater integrado.',
     'opensource.enlarge': 'Clique para ampliar',
     'opensource.enlargeAria': 'Ampliar captura de tela do WowRust',
-    'opensource.lightboxTitle': 'WowRust v0.9.0 — Prévia da Interface Midnight Edition',
+    'opensource.lightboxTitle': 'WowRust v0.9.0: Prévia da Interface Midnight Edition',
     'opensource.lightboxCloseAria': 'Fechar prévia da imagem',
     'opensource.repoBtn': 'Ver no GitHub',
     'opensource.releaseBtn': 'Última Versão',

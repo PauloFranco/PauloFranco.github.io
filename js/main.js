@@ -1,4 +1,4 @@
-/* Paulo Franco — Minimal Vanilla JS Controller (Zero Dependencies) */
+/* Paulo Franco: Minimal Vanilla JS Controller (Zero Dependencies) */
 (function () {
   'use strict';
 
@@ -26,6 +26,14 @@
     }
   }
 
+  function detectBrowserLang() {
+    var langs = (navigator.languages && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ''];
+    var primary = String(langs[0] || '').toLowerCase();
+    return primary.indexOf('pt') === 0 ? 'pt' : 'en';
+  }
+
   function getInitialLang() {
     var params = new URLSearchParams(window.location.search);
     var queryLang = (params.get('lang') || '').toLowerCase();
@@ -35,7 +43,7 @@
     var stored = safeGetStorage(LANG_KEY);
     if (stored === 'pt' || stored === 'en') return stored;
 
-    return 'en';
+    return detectBrowserLang();
   }
 
   function t(key) {

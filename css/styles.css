@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Paulo Franco — Modern Bento-Grid Portfolio
+   Paulo Franco: Modern Bento-Grid Portfolio
    Pure CSS3 | Dark & Light Themes | Responsive 12-Column Grid
    ========================================================================== */
 
@@ -566,7 +566,7 @@ button {
   font-size: 12.5px;
 }
 
-/* Featured Project — WowRust */
+/* Featured Project: WowRust */
 .version-badge {
   display: inline-flex;
   align-items: center;
@@ -723,7 +723,7 @@ button {
   color: var(--accent);
 }
 
-/* Preview Composition (Web + Mobile side by side) — Compact */
+/* Preview Composition (Web + Mobile side by side): Compact */
 .preview-composition {
   position: relative;
   display: flex;
@@ -986,18 +986,46 @@ button {
   gap: 12px;
 }
 
-.client-monogram {
-  width: 38px;
-  height: 38px;
+.client-logo {
+  width: 40px;
+  height: 40px;
   border-radius: 10px;
   display: grid;
   place-items: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #f1f5f9;
+  border: 1px solid var(--border-subtle);
+  padding: 5px;
+}
+
+[data-theme="dark"] .client-logo {
+  background: #e2e8f0;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.client-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.client-logo-fallback {
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   color: #ffffff;
-  flex-shrink: 0;
   letter-spacing: -0.02em;
+}
+
+.client-logo-fallback[hidden] {
+  display: none;
 }
 
 .mono-dataart { background: linear-gradient(135deg, #2563eb, #0ea5e9); }
