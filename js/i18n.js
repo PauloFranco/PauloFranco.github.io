@@ -27,7 +27,7 @@ window.PORTFOLIO_I18N = {
 
     'featured.eyebrow': 'Featured Project',
     'featured.status': 'Active',
-    'featured.desc': 'Strategic preparation platform for Brazilian public civil-service exams (concursos públicos), with an active Banco do Nordeste (BNB) proof-of-concept covering Analista Bancário and Analista de Sistemas — including exam/topic catalog analytics, curated question banks, practice attempts, and a mobile-first editorial UI.',
+    'featured.desc': 'Strategic preparation platform for Brazilian civil-service exams (concursos) covering BNB and Banco Central (BCB). Features 1,319 official questions across 12 verified exam packs, ingested via a custom Blood CLI crawler that scrapes and parses official PDFs and answer keys from Cebraspe, Cesgranrio, FGV, and FCC.',
     'featured.liveBtn': 'View Live',
     'featured.privateRepo': 'Private Repository',
     'featured.enlarge': 'Click to enlarge',
@@ -189,7 +189,7 @@ window.PORTFOLIO_I18N = {
 
     'featured.eyebrow': 'Projeto em Destaque',
     'featured.status': 'Ativo',
-    'featured.desc': 'Plataforma de preparação estratégica para concursos públicos brasileiros, com prova de conceito ativa do Banco do Nordeste (BNB) cobrindo Analista Bancário e Analista de Sistemas — incluindo análise de editais e tópicos, banco de questões curado, simulados e interface editorial mobile-first.',
+    'featured.desc': 'Plataforma de preparação estratégica para concursos públicos cobrindo BNB e Banco Central (BCB). Conta com 1.319 questões oficiais em 12 pacotes de provas verificados, ingeridos via crawler CLI em Blood que extrai e processa PDFs oficiais e gabaritos de Cebraspe, Cesgranrio, FGV e FCC.',
     'featured.liveBtn': 'Ver ao Vivo',
     'featured.privateRepo': 'Repositório Privado',
     'featured.enlarge': 'Clique para ampliar',

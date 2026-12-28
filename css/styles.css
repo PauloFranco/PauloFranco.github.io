@@ -693,6 +693,16 @@ button {
   color: #1a73e8;
 }
 
+.tag-blood {
+  background: rgba(220, 38, 38, 0.1);
+  border-color: rgba(220, 38, 38, 0.24);
+  color: #dc2626;
+}
+
+[data-theme="light"] .tag-blood {
+  color: #b91c1c;
+}
+
 .featured-actions {
   margin-top: auto;
   display: flex;
