@@ -1004,33 +1004,6 @@ button {
   color: var(--text);
 }
 
-.pill-cyan {
-  background: var(--accent-soft);
-  border-color: rgba(56, 189, 248, 0.24);
-  color: var(--accent);
-}
-
-.pill-indigo {
-  background: var(--accent-2-soft);
-  border-color: rgba(129, 140, 248, 0.24);
-  color: var(--accent-2);
-}
-
-.pill-emerald {
-  background: var(--emerald-soft);
-  border-color: rgba(52, 211, 153, 0.24);
-  color: var(--emerald);
-}
-
-.pill-blood {
-  background: rgba(220, 38, 38, 0.1);
-  border-color: rgba(220, 38, 38, 0.24);
-  color: #dc2626;
-}
-
-[data-theme="light"] .pill-blood {
-  color: #b91c1c;
-}
 
 /* Clients Grid */
 .clients-grid {
