@@ -322,15 +322,14 @@ button {
 }
 
 .card-opensource {
-  grid-column: span 4;
-  grid-row: span 2;
+  grid-column: span 12;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
 }
 
 .card-skills {
-  grid-column: span 8;
+  grid-column: span 12;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -566,7 +565,75 @@ button {
   font-size: 12.5px;
 }
 
-/* Featured Project: WowRust */
+/* Open Source Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  min-width: 0;
+}
+
+.project-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.project-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.project-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  flex-shrink: 0;
+  background: #0e0e0e;
+  border: 1px solid var(--border-subtle);
+}
+
+.project-card-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.project-card .preview-trigger-sm {
+  max-height: 120px;
+}
+
+.project-card .preview-trigger-sm img {
+  max-height: 120px;
+  aspect-ratio: 16 / 9;
+}
+
+.project-card .featured-actions {
+  margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Featured Project badges */
 .version-badge {
   display: inline-flex;
   align-items: center;
@@ -1478,10 +1545,6 @@ button {
   .card-clients,
   .card-experience {
     grid-column: span 12;
-  }
-
-  .card-opensource {
-    grid-row: auto;
   }
 
   .card-skills {

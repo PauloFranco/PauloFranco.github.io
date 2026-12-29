@@ -246,63 +246,140 @@
         </div>
       </section>
 
-      <!-- OPEN SOURCE PROJECT: WOWRUST -->
+      <!-- OPEN SOURCE PROJECTS -->
       <section class="card card-opensource" aria-labelledby="opensource-heading">
-        <div class="card-head">
-          <div>
-            <span class="card-eyebrow" data-i18n="opensource.eyebrow">Open Source</span>
-            <h2 id="opensource-heading" class="card-title">WowRust</h2>
-          </div>
-          <span class="version-badge">v0.9.0</span>
+        <div>
+          <span class="card-eyebrow" data-i18n="opensource.eyebrow">Open Source</span>
+          <h2 id="opensource-heading" class="card-title" data-i18n="opensource.title">Projects &amp; Libraries</h2>
+          <p class="card-subtitle" data-i18n="opensource.subtitle">Public tools and libraries I build and maintain.</p>
         </div>
 
-        <button
-          type="button"
-          id="wowrust-preview-btn"
-          class="preview-trigger preview-trigger-sm"
-          aria-label="Enlarge WowRust screenshot preview"
-          data-i18n-aria="opensource.enlargeAria"
-        >
-          <img
-            src="images/wowrust-preview.jpg"
-            alt="WowRust Midnight Edition addon manager interface"
-            width="1306"
-            height="853"
-          >
-          <span class="preview-cue">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <path d="m21 21-4.3-4.3"></path>
-              <path d="M11 8v6M8 11h6"></path>
-            </svg>
-            <span data-i18n="opensource.enlarge">Click to enlarge</span>
-          </span>
-        </button>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-head">
+              <h3 class="project-card-name">WowRust</h3>
+              <span class="version-badge">v0.9.0</span>
+            </div>
 
-        <p class="project-desc" data-i18n="opensource.desc">A lightweight, native Windows World of Warcraft addon manager built in pure Rust with a GPU-accelerated Iced 0.14 UI. Sub-second startup, 60fps scrolling, multi-provider fingerprint matching (CurseForge, Wago, WoWInterface, GitHub), and built-in auto-updater.</p>
+            <button
+              type="button"
+              id="wowrust-preview-btn"
+              class="preview-trigger preview-trigger-sm"
+              aria-label="Enlarge WowRust screenshot preview"
+              data-i18n-aria="opensource.wowrust.enlargeAria"
+            >
+              <img
+                src="images/wowrust-preview.jpg"
+                alt="WowRust Midnight Edition addon manager interface"
+                width="1306"
+                height="853"
+              >
+              <span class="preview-cue">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                  <path d="M11 8v6M8 11h6"></path>
+                </svg>
+                <span data-i18n="opensource.wowrust.enlarge">Click to enlarge</span>
+              </span>
+            </button>
 
-        <div class="tag-row">
-          <span class="tag tag-rust">Rust</span>
-          <span class="tag">Iced 0.14</span>
-          <span class="tag">wgpu</span>
-          <span class="tag">SQLite</span>
-          <span class="tag">Windows</span>
-        </div>
+            <p class="project-desc" data-i18n="opensource.wowrust.desc">A lightweight, native Windows World of Warcraft addon manager built in pure Rust with a GPU-accelerated Iced 0.14 UI. Sub-second startup, 60fps scrolling, multi-provider fingerprint matching (CurseForge, Wago, WoWInterface, GitHub), and built-in auto-updater.</p>
 
-        <div class="featured-actions">
-          <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/wowrust" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
-            </svg>
-            <span data-i18n="opensource.repoBtn">View on GitHub</span>
-          </a>
-          <a class="btn btn-secondary btn-sm" href="https://github.com/PauloFranco/wowrust/releases" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="opensource.releaseBtn">Latest Release</span>
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17 17 7"></path>
-              <path d="M7 7h10v10"></path>
-            </svg>
-          </a>
+            <div class="tag-row">
+              <span class="tag tag-rust">Rust</span>
+              <span class="tag">Iced 0.14</span>
+              <span class="tag">wgpu</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Windows</span>
+            </div>
+
+            <div class="featured-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/wowrust" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                </svg>
+                <span data-i18n="opensource.repoBtn">View on GitHub</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/PauloFranco/wowrust/releases" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="opensource.releaseBtn">Latest Release</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <div class="project-card-brand">
+                <img class="project-card-icon" src="images/logos/bloodletting-icon.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
+                <h3 class="project-card-name">bloodletting</h3>
+              </div>
+              <span class="version-badge">v0.1.0</span>
+            </div>
+
+            <p class="project-desc" data-i18n="opensource.bloodletting.desc">A pure-Blood PDF parser and text extraction library with a standalone CLI. Zero host capabilities (caps: []), no FFI or external PDF binaries. Turns PDF bytes into metadata, plain text, Markdown, and search hits. Powers hemodoc as its PDF engine.</p>
+
+            <div class="tag-row">
+              <span class="tag tag-blood">Blood 0.0.25</span>
+              <span class="tag">PDF</span>
+              <span class="tag">CLI</span>
+              <span class="tag">caps: []</span>
+            </div>
+
+            <div class="featured-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/bloodletting" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                </svg>
+                <span data-i18n="opensource.repoBtn">View on GitHub</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://paulofranco.github.io/bloodletting/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="opensource.siteBtn">View Site</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-head">
+              <div class="project-card-brand">
+                <img class="project-card-icon" src="images/logos/hemodoc-icon.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
+                <h3 class="project-card-name">hemodoc</h3>
+              </div>
+              <span class="version-badge">v0.3.0</span>
+            </div>
+
+            <p class="project-desc" data-i18n="opensource.hemodoc.desc">A pure-Blood library and CLI for crawling public sites, extracting PDFs, and parsing structured assessments into JSON, JSONL, or Markdown. Uses bloodletting as its PDF engine, with SSRF-hardened fetching and pluggable true/false and multiple-choice parsers.</p>
+
+            <div class="tag-row">
+              <span class="tag tag-blood">Blood 0.0.25</span>
+              <span class="tag">Crawler</span>
+              <span class="tag">PDF</span>
+              <span class="tag">CLI</span>
+            </div>
+
+            <div class="featured-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/hemodoc" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                </svg>
+                <span data-i18n="opensource.repoBtn">View on GitHub</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://paulofranco.github.io/hemodoc/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="opensource.siteBtn">View Site</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -744,13 +821,13 @@
   <dialog id="wowrust-lightbox" class="lightbox" aria-labelledby="lightbox-heading">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <h3 id="lightbox-heading" class="lightbox-title" data-i18n="opensource.lightboxTitle">WowRust v0.9.0: Midnight Edition UI Preview</h3>
+        <h3 id="lightbox-heading" class="lightbox-title" data-i18n="opensource.wowrust.lightboxTitle">WowRust v0.9.0: Midnight Edition UI Preview</h3>
         <button
           type="button"
           id="lightbox-close"
           class="lightbox-close"
           aria-label="Close screenshot preview"
-          data-i18n-aria="opensource.lightboxCloseAria"
+          data-i18n-aria="opensource.wowrust.lightboxCloseAria"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>

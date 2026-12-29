@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>bloodletting</title>
+  <rect width="1024" height="1024" rx="224" fill="#0e0e0e"/>
+  <!-- Bled Folio emblem: dog-eared archival sheet pierced by a crimson lancet and dripping ink -->
+  <g>
+    <!-- Upper bone paper with dog-ear fold and raw document bar cutouts -->
+    <path fill="#f4f1ea" fill-rule="evenodd" d="M308 148 H620 V280 H752 V584 H272 V184 A36 36 0 0 1 308 148 Z M644 152 L748 256 H644 Z M344 232 H556 V268 H344 Z M344 308 H680 V344 H344 Z M344 384 H456 V420 H344 Z M568 384 H680 V420 H568 Z M344 460 H456 V496 H344 Z M568 460 H636 V496 H568 Z"/>
+    <!-- Crimson lancet incision, saturated lower bleed hem, and hanging meniscus drips -->
+    <path fill="#dc1f3a" d="M512 356 L532 404 V572 H752 V620 A36 36 0 0 1 716 656 H696 C678 656 667 672 667 698 C667 716 679 730 679 749 A27 27 0 0 1 625 749 C625 730 637 716 637 698 C637 672 626 656 608 656 H556 C536 656 528 700 512 700 C496 700 488 656 468 656 H416 C396 656 386 668 386 686 C386 696 398 700 398 714 A26 26 0 0 1 346 714 C346 700 358 696 358 686 C358 668 348 656 328 656 H308 A36 36 0 0 1 272 620 V572 H492 V404 Z"/>
+    <!-- Detached center teardrop beneath lancet incision -->
+    <path fill="#dc1f3a" d="M512 732 C522 762 564 798 564 836 A52 52 0 0 1 460 836 C460 798 502 762 512 732 Z"/>
+    <!-- Detached right micro-drop -->
+    <path fill="#dc1f3a" d="M652 808 C657 820 670 829 670 842 A18 18 0 0 1 634 842 C634 829 647 820 652 808 Z"/>
+  </g>
+</svg>

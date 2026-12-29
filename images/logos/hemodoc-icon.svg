@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>hemodoc</title>
+  <rect width="1024" height="1024" rx="224" fill="#0e0e0e"/>
+  <!-- Dissected Sheet emblem: archival folded page sliced by crimson extraction beam -->
+  <g>
+    <!-- Upper raw page half -->
+    <path fill="#f4f1ea" fill-rule="evenodd" d="M308 192 H620 V324 H752 V468 H272 V228 A36 36 0 0 1 308 192 Z M644 196 L748 300 H644 Z M344 282 H564 V320 H344 Z M344 358 H676 V396 H344 Z"/>
+    <!-- Crimson horizontal optical extraction cut -->
+    <rect x="168" y="492" width="688" height="56" fill="#dc1f3a"/>
+    <!-- Lower structured parsed half -->
+    <path fill="#f4f1ea" fill-rule="evenodd" d="M272 572 H752 V796 A36 36 0 0 1 716 832 H308 A36 36 0 0 1 272 796 Z M344 624 H400 V680 H344 Z M428 633 H680 V671 H428 Z M344 712 H400 V768 H344 Z M428 721 H624 V759 H428 Z"/>
+    <!-- Extracted answer-key indicator -->
+    <rect x="344" y="624" width="56" height="56" fill="#dc1f3a"/>
+  </g>
+</svg>
