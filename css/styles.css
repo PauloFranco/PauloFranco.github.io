@@ -1022,6 +1022,16 @@ button {
   color: var(--emerald);
 }
 
+.pill-blood {
+  background: rgba(220, 38, 38, 0.1);
+  border-color: rgba(220, 38, 38, 0.24);
+  color: #dc2626;
+}
+
+[data-theme="light"] .pill-blood {
+  color: #b91c1c;
+}
+
 /* Clients Grid */
 .clients-grid {
   display: grid;
