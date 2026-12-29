@@ -60,7 +60,8 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/bloodletting-demo.css?v=4">
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content" data-i18n="skip.content">Skip to main content</a>
@@ -133,7 +134,7 @@
 
           <div class="hero-bio" style="margin-top: 18px;">
             <p data-i18n="hero.bio1">Software Engineer and Tech Lead with over a decade of experience building, modernizing, and scaling web applications, primarily with PHP and Laravel, for banks, financial services, and enterprise clients.</p>
-            <p data-i18n="hero.bio2">Working closely with multicultural remote teams to guide technical decisions, modernize legacy platforms, harden security, and eliminate critical database bottlenecks. Outside of web backends, I build native desktop tooling in Rust.</p>
+            <p data-i18n="hero.bio2">Working closely with multicultural remote teams to guide technical decisions, modernize legacy platforms, harden security, and eliminate critical database bottlenecks. Outside of web backends, I build native desktop tooling in Rust and systems tooling in Blood.</p>
           </div>
         </div>
 
@@ -168,93 +169,270 @@
         </div>
       </section>
 
-      <!-- FEATURED PROJECT: APOSTILANDO -->
+      <!-- FEATURED PROJECT: BLOODLETTING -->
       <section id="projects" class="card card-featured" aria-labelledby="featured-heading">
         <div class="card-head">
           <div>
             <span class="card-eyebrow" data-i18n="featured.eyebrow">Featured Project</span>
-            <h2 id="featured-heading" class="card-title">Apostilando</h2>
+            <h2 id="featured-heading" class="card-title">bloodletting</h2>
           </div>
-          <span class="version-badge version-badge-active" data-i18n="featured.status">Active</span>
+          <span class="version-badge">v0.1.1</span>
         </div>
 
-        <div class="preview-composition">
-          <button
-            type="button"
-            id="apostilando-web-btn"
-            class="preview-desktop-trigger"
-            aria-label="Enlarge Apostilando desktop screenshot"
-            data-i18n-aria="featured.enlargeWebAria"
-          >
-            <img
-              src="images/apostilando-web-preview.png"
-              alt="Apostilando web interface showing exam analytics and topic probability rankings"
-              data-i18n-alt="featured.webAlt"
-              width="1440"
-              height="900"
-            >
-            <span class="preview-cue">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="8"></circle>
-                <path d="m21 21-4.3-4.3"></path>
-                <path d="M11 8v6M8 11h6"></path>
-              </svg>
-              <span data-i18n="featured.enlarge">Click to enlarge</span>
-            </span>
-          </button>
-          <button
-            type="button"
-            id="apostilando-mobile-btn"
-            class="preview-mobile-trigger"
-            aria-label="Enlarge Apostilando mobile screenshot"
-            data-i18n-aria="featured.enlargeMobileAria"
-          >
-            <div class="phone-frame">
-              <img
-                src="images/apostilando-mobile-preview.png"
-                alt="Apostilando mobile interface with native bottom navigation"
-                data-i18n-alt="featured.mobileAlt"
-                width="390"
-                height="844"
-              >
-            </div>
-          </button>
+        <div id="bl-demo" class="bl-demo" aria-label="bloodletting performance demo">
+                <div class="bs-vs-stage" aria-label="Comparison between legacy Python PDF extraction and bloodletting">
+                  <div class="bs-legacy-stage">
+                    <div class="bs-stage-eyebrow">
+                      <span>LEGACY EXTRACTION · ONE PDF AT A TIME</span>
+                      <span>STALLING</span>
+                    </div>
+                    <div class="bs-legacy-grid">
+                      <svg class="bs-legacy-cast" viewBox="0 0 210 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sleeping, waiting, and stressed PDF document characters">
+                        <ellipse cx="105" cy="144" rx="92" ry="6" fill="rgba(0,0,0,0.28)"/>
+                        <!-- Floating Zzz -->
+                        <g class="bs-zzz" fill="#9a938c" font-family="IBM Plex Mono, monospace" font-weight="700">
+                          <text x="20" y="34" font-size="11">Z</text>
+                          <text x="31" y="23" font-size="14">Z</text>
+                        </g>
+                        <g class="bs-zzz bs-zzz-2" fill="#77716c" font-family="IBM Plex Mono, monospace" font-weight="700">
+                          <text x="14" y="47" font-size="8">z</text>
+                        </g>
+                        <!-- Sleeping sheet -->
+                        <g transform="translate(10,54)">
+                          <path d="M2 0H36L46 10V68H2V0Z" fill="#ebe6da" stroke="#2c2626" stroke-width="1.5"/>
+                          <path d="M36 0V10H46" fill="#d3ccbc"/>
+                          <path d="M12 31C14 34 18 34 20 31M28 31C30 34 34 34 36 31" stroke="#231f1f" stroke-width="1.6" stroke-linecap="round"/>
+                          <path d="M20 43C22 45 26 45 28 43" stroke="#231f1f" stroke-width="1.5" stroke-linecap="round"/>
+                          <line x1="17" y1="68" x2="17" y2="81" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                          <line x1="31" y1="68" x2="31" y2="81" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                        </g>
+                        <!-- Waiting sheet -->
+                        <g transform="translate(72,46)">
+                          <path d="M2 0H40L50 10V76H2V0Z" fill="#f0ebe0" stroke="#2c2626" stroke-width="1.5"/>
+                          <path d="M40 0V10H50" fill="#d6cfbf"/>
+                          <rect x="13" y="34" width="9" height="2.4" fill="#231f1f"/>
+                          <rect x="30" y="34" width="9" height="2.4" fill="#231f1f"/>
+                          <line x1="21" y1="49" x2="32" y2="49" stroke="#231f1f" stroke-width="1.8" stroke-linecap="round"/>
+                          <line x1="18" y1="76" x2="18" y2="90" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                          <line x1="34" y1="76" x2="34" y2="90" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                        </g>
+                        <!-- Processing / stressed sheet -->
+                        <g transform="translate(138,44)">
+                          <path d="M2 0H42L52 10V78H2V0Z" fill="#f4f1ea" stroke="#dc1f3a" stroke-width="1.6"/>
+                          <path d="M42 0V10H52" fill="#d6cfbf"/>
+                          <path d="M47 16C49 20 50 22 47 24C44 22 45 20 47 16Z" fill="#7ec2f4"/>
+                          <path d="M13 31L21 39M21 31L13 39M33 31L41 39M41 31L33 39" stroke="#231f1f" stroke-width="1.9" stroke-linecap="round"/>
+                          <path d="M19 52Q23 48 27 52T35 52" stroke="#231f1f" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+                          <line x1="19" y1="78" x2="19" y2="92" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                          <line x1="36" y1="78" x2="36" y2="92" stroke="#5b544e" stroke-width="2.5" stroke-linecap="round"/>
+                        </g>
+                        <g font-family="IBM Plex Mono, monospace" font-size="8.5" text-anchor="middle">
+                          <text x="34" y="160" fill="#817a73">zzz...</text>
+                          <text x="98" y="160" fill="#9a938c">waiting</text>
+                          <text x="165" y="160" fill="#dc1f3a" font-weight="700">processing</text>
+                        </g>
+                      </svg>
+
+                      <div class="bs-term" aria-label="Stalling legacy extraction terminal">
+                        <div class="bs-term-head">
+                          <span class="bs-term-dots"><i></i><i></i><i></i></span>
+                          <span>legacy_extract.py · stalling</span>
+                        </div>
+                        <div class="bs-term-metrics">
+                          <span>PARSING 1,098 ms</span>
+                          <span class="is-hot">RAM 163 MB</span>
+                        </div>
+                        <div class="bs-term-progress"><span></span></div>
+                        <div class="bs-term-lines">
+                          <span>$ python3 extract.py report.pdf</span>
+                          <span style="color:#8d8680;">warn: spawning subprocess...</span>
+                          <span>out: Relat??rio [0xBF??]<span class="bs-tofu"><i></i><i></i><i></i><i></i></span></span>
+                          <span class="is-err">err: /ToUnicode decode miss</span>
+                        </div>
+                        <div class="bs-term-stall">STALLED · 1,344 ms · 188.7 MB</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bs-velocity-stage">
+                    <span class="bs-slash bs-slash-1" aria-hidden="true"></span>
+                    <span class="bs-slash bs-slash-2" aria-hidden="true"></span>
+                    <span class="bs-slash bs-slash-3" aria-hidden="true"></span>
+                    <div class="bs-stage-eyebrow bs-stage-eyebrow--red">
+                      <span>PURE BLOOD 0.0.25 · CAPS: []</span>
+                      <button type="button" class="bs-replay-btn" id="replay-incision">Replay incision ↻</button>
+                    </div>
+
+                    <span class="bs-float-chip bs-fc-1" aria-hidden="true"># Quarterly Report</span>
+                    <span class="bs-float-chip bs-float-chip--red bs-fc-2" aria-hidden="true">Relatório · UTF-8</span>
+                    <span class="bs-float-chip bs-fc-3" aria-hidden="true">match: "invoice" [p.4]</span>
+                    <span class="bs-float-chip bs-float-chip--red bs-fc-4" aria-hidden="true">5.12 ms · 2.7 MB</span>
+
+                    <div class="bs-velocity-center">
+                      <div class="bs-velocity-box">
+                        <div class="bs-velocity-tag">bloodletting</div>
+                        <div class="bs-velocity-num" id="velocity-counter" data-target="2125">2,125</div>
+                        <div class="bs-velocity-unit">pages / second</div>
+                      </div>
+
+                      <div class="bs-mascot-wrap">
+                        <svg class="bs-mascot-svg" viewBox="0 0 116 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Smiling crimson blood-drop mascot holding a geometric lancet">
+                          <defs>
+                            <radialGradient id="dropGrad" cx="38%" cy="34%" r="68%">
+                              <stop offset="0%" stop-color="#ff5a6c"/>
+                              <stop offset="52%" stop-color="#dc1f3a"/>
+                              <stop offset="100%" stop-color="#870d21"/>
+                            </radialGradient>
+                          </defs>
+                          <!-- Spotlight puddle -->
+                          <ellipse cx="52" cy="118" rx="34" ry="6" fill="rgba(220,31,58,0.28)"/>
+                          <!-- Legs -->
+                          <rect x="37" y="96" width="9" height="20" rx="4.5" fill="#9c1228"/>
+                          <rect x="57" y="96" width="9" height="20" rx="4.5" fill="#9c1228"/>
+                          <!-- Left arm waving -->
+                          <path d="M24 72L10 60" stroke="#b91630" stroke-width="7" stroke-linecap="round"/>
+                          <!-- Right arm holding lancet -->
+                          <path d="M77 73L92 67" stroke="#b91630" stroke-width="7" stroke-linecap="round"/>
+                          <!-- Geometric lancet dagger -->
+                          <g transform="translate(92,66) rotate(-14)">
+                            <rect x="-2.5" y="0" width="5" height="17" rx="1.5" fill="#2b2424"/>
+                            <rect x="-6.5" y="-2" width="13" height="3.5" rx="1" fill="#f4f1ea"/>
+                            <polygon points="-4,-2 0,-34 4,-2" fill="#f4f1ea" stroke="#2b2424" stroke-width="1"/>
+                            <polygon points="0,-34 4,-2 0,-2" fill="#dcd6c8"/>
+                            <rect x="-1" y="-12" width="2" height="10" fill="#dc1f3a"/>
+                          </g>
+                          <!-- Droplet body -->
+                          <path d="M51 12C51 12 84 52 84 74C84 94 69 107 51 107C33 107 18 94 18 74C18 52 51 12 51 12Z" fill="url(#dropGrad)" stroke="#5c0816" stroke-width="2"/>
+                          <!-- Gloss highlight -->
+                          <path d="M36 46C31 54 27 64 27 72" stroke="#ff99a4" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+                          <circle cx="41" cy="37" r="2.6" fill="#ffd2d6" opacity="0.8"/>
+                          <!-- Cheerful face -->
+                          <circle cx="41" cy="72" r="5" fill="#1b0a0d"/>
+                          <circle cx="61" cy="72" r="5" fill="#1b0a0d"/>
+                          <circle cx="39.5" cy="70.5" r="1.8" fill="#ffffff"/>
+                          <circle cx="59.5" cy="70.5" r="1.8" fill="#ffffff"/>
+                          <ellipse cx="33" cy="80" rx="4.2" ry="2.4" fill="#ff7d8a" opacity="0.6"/>
+                          <ellipse cx="69" cy="80" rx="4.2" ry="2.4" fill="#ff7d8a" opacity="0.6"/>
+                          <path d="M44 82C46.5 87.5 55.5 87.5 58 82" stroke="#1b0a0d" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <div class="bs-stage-eyebrow">
+                      <span>caps: [] · safe</span>
+                      <span>0 runtime deps · 0 Python</span>
+                    </div>
+                  </div>
+                </div>
         </div>
 
-        <p class="project-desc" data-i18n="featured.desc">Strategic preparation platform for Brazilian civil-service exams (concursos) covering BNB and Banco Central (BCB). Features 1,319 official questions across 12 verified exam packs, ingested via a custom Blood CLI crawler that scrapes and parses official PDFs and answer keys from Cebraspe, Cesgranrio, FGV, and FCC.</p>
+        <p class="project-desc" data-i18n="featured.desc">Pure-Blood PDF parser and CLI: 2,125 pages/second, 2.7 MB peak memory, 559 KB single binary. Zero host capabilities (caps: []), zero runtime dependencies. Powers hemodoc.</p>
 
         <div class="tag-row">
-          <span class="tag tag-php">PHP 8.3</span>
-          <span class="tag tag-laravel">Laravel</span>
-          <span class="tag">Livewire 4</span>
-          <span class="tag tag-gcp">Cloud Run</span>
-          <span class="tag">Firestore</span>
-          <span class="tag tag-blood">Blood</span>
-          <span class="tag">Pest</span>
+          <span class="tag tag-blood">Blood 0.0.25</span>
+          <span class="tag">PDF</span>
+          <span class="tag">CLI</span>
+          <span class="tag">caps: []</span>
         </div>
 
         <div class="featured-actions">
-          <a class="btn btn-primary btn-sm" href="https://apostilando.cloud.run" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
-              <path d="M2 12h20"></path>
+          <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/bloodletting" target="_blank" rel="noopener noreferrer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
             </svg>
-            <span data-i18n="featured.liveBtn">View Live</span>
+            <span data-i18n="featured.repoBtn">View on GitHub</span>
           </a>
-          <span class="private-badge" data-i18n="featured.privateRepo">Private Repository</span>
+          <a class="btn btn-secondary btn-sm" href="https://bloodletting.cloud.run" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="featured.liveBtn">View Live</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
         </div>
       </section>
 
-      <!-- OPEN SOURCE PROJECTS -->
+      <!-- PROJECTS & LIBRARIES -->
       <section class="card card-opensource" aria-labelledby="opensource-heading">
         <div>
-          <span class="card-eyebrow" data-i18n="opensource.eyebrow">Open Source</span>
+          <span class="card-eyebrow" data-i18n="opensource.eyebrow">Projects</span>
           <h2 id="opensource-heading" class="card-title" data-i18n="opensource.title">Projects &amp; Libraries</h2>
-          <p class="card-subtitle" data-i18n="opensource.subtitle">Public tools and libraries I build and maintain.</p>
+          <p class="card-subtitle" data-i18n="opensource.subtitle">Selected tools and libraries I build and maintain.</p>
         </div>
 
         <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-head">
+              <h3 class="project-card-name">Apostilando</h3>
+              <span class="version-badge version-badge-active" data-i18n="opensource.apostilando.status">Active</span>
+            </div>
+
+            <div class="preview-composition">
+              <button
+                type="button"
+                id="apostilando-web-btn"
+                class="preview-desktop-trigger"
+                aria-label="Enlarge Apostilando desktop screenshot"
+                data-i18n-aria="opensource.apostilando.enlargeWebAria"
+              >
+                <img
+                  src="images/apostilando-web-preview.png"
+                  alt="Apostilando web interface showing exam analytics and topic probability rankings"
+                  data-i18n-alt="opensource.apostilando.webAlt"
+                  width="1440"
+                  height="900"
+                >
+                <span class="preview-cue">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                    <path d="M11 8v6M8 11h6"></path>
+                  </svg>
+                  <span data-i18n="opensource.apostilando.enlarge">Click to enlarge</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                id="apostilando-mobile-btn"
+                class="preview-mobile-trigger"
+                aria-label="Enlarge Apostilando mobile screenshot"
+                data-i18n-aria="opensource.apostilando.enlargeMobileAria"
+              >
+                <div class="phone-frame">
+                  <img
+                    src="images/apostilando-mobile-preview.png"
+                    alt="Apostilando mobile interface with native bottom navigation"
+                    data-i18n-alt="opensource.apostilando.mobileAlt"
+                    width="390"
+                    height="844"
+                  >
+                </div>
+              </button>
+            </div>
+
+            <p class="project-desc" data-i18n="opensource.apostilando.desc">Strategic preparation for Brazilian civil-service exams covering BNB and Banco Central (BCB), with 1,319 official questions across 12 verified exam packs and a mobile-first editorial UI.</p>
+
+            <div class="tag-row">
+              <span class="tag tag-php">PHP 8.3</span>
+              <span class="tag tag-laravel">Laravel</span>
+              <span class="tag">Livewire 4</span>
+              <span class="tag tag-blood">Blood</span>
+              <span class="tag tag-gcp">Cloud Run</span>
+            </div>
+
+            <div class="featured-actions">
+              <a class="btn btn-primary btn-sm" href="https://apostilando.cloud.run" target="_blank" rel="noopener noreferrer">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+                <span data-i18n="opensource.siteBtn">View Site</span>
+              </a>
+              <span class="private-badge" data-i18n="opensource.apostilando.privateRepo">Private Repository</span>
+            </div>
+          </article>
+
           <article class="project-card">
             <div class="project-card-head">
               <h3 class="project-card-name">WowRust</h3>
@@ -303,41 +481,6 @@
               </a>
               <a class="btn btn-secondary btn-sm" href="https://github.com/PauloFranco/wowrust/releases" target="_blank" rel="noopener noreferrer">
                 <span data-i18n="opensource.releaseBtn">Latest Release</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M7 17 17 7"></path>
-                  <path d="M7 7h10v10"></path>
-                </svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card-head">
-              <div class="project-card-brand">
-                <img class="project-card-icon" src="images/logos/bloodletting-icon.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
-                <h3 class="project-card-name">bloodletting</h3>
-              </div>
-              <span class="version-badge">v0.1.0</span>
-            </div>
-
-            <p class="project-desc" data-i18n="opensource.bloodletting.desc">A pure-Blood PDF parser and text extraction library with a standalone CLI. Zero host capabilities (caps: []), no FFI or external PDF binaries. Turns PDF bytes into metadata, plain text, Markdown, and search hits. Powers hemodoc as its PDF engine.</p>
-
-            <div class="tag-row">
-              <span class="tag tag-blood">Blood 0.0.25</span>
-              <span class="tag">PDF</span>
-              <span class="tag">CLI</span>
-              <span class="tag">caps: []</span>
-            </div>
-
-            <div class="featured-actions">
-              <a class="btn btn-primary btn-sm" href="https://github.com/PauloFranco/bloodletting" target="_blank" rel="noopener noreferrer">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
-                </svg>
-                <span data-i18n="opensource.repoBtn">View on GitHub</span>
-              </a>
-              <a class="btn btn-secondary btn-sm" href="https://paulofranco.github.io/bloodletting/" target="_blank" rel="noopener noreferrer">
-                <span data-i18n="opensource.siteBtn">View Site</span>
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M7 17 17 7"></path>
                   <path d="M7 7h10v10"></path>
@@ -850,12 +993,12 @@
   <dialog id="apostilando-web-lightbox" class="lightbox" aria-labelledby="apostilando-web-lightbox-heading">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <h3 id="apostilando-web-lightbox-heading" class="lightbox-title" data-i18n="featured.webLightboxTitle">Apostilando: Desktop Web Interface</h3>
+        <h3 id="apostilando-web-lightbox-heading" class="lightbox-title" data-i18n="opensource.apostilando.webLightboxTitle">Apostilando: Desktop Web Interface</h3>
         <button
           type="button"
           class="lightbox-close apostilando-web-lightbox-close"
           aria-label="Close screenshot preview"
-          data-i18n-aria="featured.lightboxCloseAria"
+          data-i18n-aria="opensource.apostilando.lightboxCloseAria"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
@@ -867,7 +1010,7 @@
         class="lightbox-img"
         src="images/apostilando-web-preview.png"
         alt="Apostilando web interface showing exam analytics and topic probability rankings"
-        data-i18n-alt="featured.webAlt"
+        data-i18n-alt="opensource.apostilando.webAlt"
         width="1440"
         height="900"
       >
@@ -878,12 +1021,12 @@
   <dialog id="apostilando-mobile-lightbox" class="lightbox lightbox-mobile" aria-labelledby="apostilando-mobile-lightbox-heading">
     <div class="lightbox-inner lightbox-inner-mobile">
       <div class="lightbox-bar">
-        <h3 id="apostilando-mobile-lightbox-heading" class="lightbox-title" data-i18n="featured.mobileLightboxTitle">Apostilando: Mobile Interface</h3>
+        <h3 id="apostilando-mobile-lightbox-heading" class="lightbox-title" data-i18n="opensource.apostilando.mobileLightboxTitle">Apostilando: Mobile Interface</h3>
         <button
           type="button"
           class="lightbox-close apostilando-mobile-lightbox-close"
           aria-label="Close screenshot preview"
-          data-i18n-aria="featured.lightboxCloseAria"
+          data-i18n-aria="opensource.apostilando.lightboxCloseAria"
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
@@ -895,14 +1038,15 @@
         class="lightbox-img lightbox-img-mobile"
         src="images/apostilando-mobile-preview.png"
         alt="Apostilando mobile interface with native bottom navigation"
-        data-i18n-alt="featured.mobileAlt"
+        data-i18n-alt="opensource.apostilando.mobileAlt"
         width="390"
         height="844"
       >
     </div>
   </dialog>
 
-  <script src="js/i18n.js?v=3" defer></script>
-  <script src="js/main.js?v=3" defer></script>
+  <script src="js/i18n.js?v=4" defer></script>
+  <script src="js/main.js?v=4" defer></script>
+  <script src="js/bloodletting-demo.js?v=4" defer></script>
 </body>
 </html>
